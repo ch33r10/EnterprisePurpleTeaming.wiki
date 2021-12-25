@@ -1,8 +1,8 @@
 <ul>
-  <li>Home</li>
+  <li><a href="https://github.com/ch33r10/EnterprisePurpleTeaming/wiki">Home</li></a>
     <ul>
-      <li>Professional Interviews</li>
-      <ul><li>Ben Goerz</li></ul>
+      <li><a href="https://github.com/ch33r10/EnterprisePurpleTeaming/wiki/Professional-Interviews">Professional Interviews</li></a>
+      <ul><li><a href="https://github.com/ch33r10/EnterprisePurpleTeaming/wiki/Ben-Goerz">Ben Goerz</li></ul></a>
     </ul>
 </li>
 </ul>
