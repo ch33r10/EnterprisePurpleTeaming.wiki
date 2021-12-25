@@ -1,0 +1,1 @@
+This page contains content for some of the professional interviews conducted for this study with written permission from participants to share. The professional interviews provide supplemental information for this study on Enterprise Purple Teaming.
