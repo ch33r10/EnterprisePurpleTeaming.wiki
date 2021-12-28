@@ -3,6 +3,7 @@
     <ul>
       <li><a href="https://github.com/ch33r10/EnterprisePurpleTeaming/wiki/Professional-Interviews">Professional Interviews</li></a>
       <ul><li><a href="https://github.com/ch33r10/EnterprisePurpleTeaming/wiki/Ben-Goerz">Ben Goerz</li></ul></a>
+      <ul><li><a href="https://github.com/ch33r10/EnterprisePurpleTeaming/wiki/Michael-A.-Raggi">Michael A. Raggi</li></ul></a>
     </ul>
 </li>
 </ul>
