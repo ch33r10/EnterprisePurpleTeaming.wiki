@@ -1,4 +1,4 @@
-<p>Ben Goerz</p>
+<p>Ben Goerz Enterprise Purple Teaming Professional Interview</p>
 <p>6/25/21</p>
 <ul>
 <li>When you leave those groups in silos, they can produce valuable results. But the collaboration and the efficiency is just not as good as if they were testing together. Also, if done correctly, I think you can do it in more digestible chunks.</li>
